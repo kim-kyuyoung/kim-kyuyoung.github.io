@@ -2,7 +2,7 @@ orcid: 0000-0001-8011-3539
 generated_from: orcid+openalex
 stats:
   count: 26
-  total_citations: 2149
+  total_citations: 2159
   h_index: 20
   i10_index: 21
   first_author_count: 4
@@ -21,7 +21,7 @@ publications:
   venue: Transactions on Electrical and Electronic Materials
   year: 2026
   date: '2026-07-31'
-  type: article
+  type: review
   doi: 10.1007/s42341-026-00718-z
   pmid: null
   cited_by_count: 1
@@ -197,7 +197,7 @@ publications:
   type: article
   doi: 10.1038/s41528-023-00238-3
   pmid: null
-  cited_by_count: 111
+  cited_by_count: 112
   oa_url: https://doi.org/10.1038/s41528-023-00238-3
   track: academic
   impact_factor: 11.6
@@ -248,7 +248,7 @@ publications:
   type: article
   doi: 10.1126/sciadv.abj0694
   pmid: '34644113'
-  cited_by_count: 74
+  cited_by_count: 75
   oa_url: https://doi.org/10.1126/sciadv.abj0694
   track: academic
   impact_factor: 11.7
@@ -322,7 +322,7 @@ publications:
   type: article
   doi: 10.1038/s41467-021-25324-w
   pmid: '34429436'
-  cited_by_count: 236
+  cited_by_count: 239
   oa_url: https://doi.org/10.1038/s41467-021-25324-w
   track: academic
   impact_factor: 14.7
@@ -536,7 +536,7 @@ publications:
   type: article
   doi: 10.1021/acsami.9b20097
   pmid: '31825585'
-  cited_by_count: 210
+  cited_by_count: 212
   oa_url: null
   track: academic
   impact_factor: 8.3
@@ -562,7 +562,7 @@ publications:
   type: article
   doi: 10.1002/admt.201900997
   pmid: null
-  cited_by_count: 42
+  cited_by_count: 43
   oa_url: null
   track: academic
   impact_factor: 6.4
@@ -684,7 +684,7 @@ publications:
   authors:
   - Kyuyoung Kim
   - Jaeho Park
-  - Ji-hoon Suh
+  - Ji-Hoon Suh
   - Min-Seong Kim
   - Yongrok Jeong
   - Inkyu Park
@@ -696,7 +696,7 @@ publications:
   type: article
   doi: 10.1016/j.sna.2017.07.020
   pmid: null
-  cited_by_count: 337
+  cited_by_count: 339
   oa_url: null
   track: academic
   impact_factor: 4.3
